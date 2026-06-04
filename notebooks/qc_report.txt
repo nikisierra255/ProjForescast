@@ -1,0 +1,105 @@
+---VENTAS---
+<class 'pandas.DataFrame'>
+RangeIndex: 3552 entries, 0 to 3551
+Data columns (total 10 columns):
+ #   Column             Non-Null Count  Dtype  
+---  ------             --------------  -----  
+ 0   fecha              3552 non-null   str    
+ 1   producto_id        3552 non-null   str    
+ 2   nombre             3552 non-null   str    
+ 3   categoria          3552 non-null   str    
+ 4   subcategoria       3552 non-null   str    
+ 5   precio_base        3552 non-null   int64  
+ 6   es_estrella        3552 non-null   bool   
+ 7   unidades_vendidas  3552 non-null   int64  
+ 8   precio_venta       3552 non-null   float64
+ 9   ingresos           3552 non-null   float64
+dtypes: bool(1), float64(2), int64(2), str(5)
+memory usage: 467.8 KB
+Nulos:
+fecha                0
+producto_id          0
+nombre               0
+categoria            0
+subcategoria         0
+precio_base          0
+es_estrella          0
+unidades_vendidas    0
+precio_venta         0
+ingresos             0
+dtype: int64
+Duplicados: 0
+Desc:
+             fecha producto_id                    nombre categoria  \
+count         3552        3552                      3552      3552   
+unique         148          24                        24         4   
+top     2021-10-25    PROD_001  Nike Air Zoom Pegasus 40   Running   
+freq            24         148                       148      1184   
+mean           NaN         NaN                       NaN       NaN   
+std            NaN         NaN                       NaN       NaN   
+min            NaN         NaN                       NaN       NaN   
+25%            NaN         NaN                       NaN       NaN   
+50%            NaN         NaN                       NaN       NaN   
+75%            NaN         NaN                       NaN       NaN   
+max            NaN         NaN                       NaN       NaN   
+
+              subcategoria  precio_base es_estrella  unidades_vendidas  \
+count                 3552  3552.000000        3552         3552.00000   
+unique                  16          NaN           2                NaN   
+top     Zapatillas Running          NaN       False                NaN   
+freq                   888          NaN        2516                NaN   
+mean                   NaN   123.125000         NaN            4.87866   
+std                    NaN   165.576753         NaN            6.31102   
+min                    NaN    20.000000         NaN            1.00000   
+25%                    NaN    48.750000         NaN            2.00000   
+50%                    NaN    72.500000         NaN            3.00000   
+75%                    NaN   118.750000         NaN            5.00000   
+max                    NaN   830.000000         NaN           85.00000   
+
+        precio_venta      ingresos  
+count    3552.000000   3552.000000  
+unique           NaN           NaN  
+top              NaN           NaN  
+freq             NaN           NaN  
+mean      121.816546    605.972323  
+std       164.017963   1079.071192  
+min        19.000000     19.460000  
+25%        47.212500    131.535000  
+50%        71.810000    216.570000  
+75%       118.220000    639.637500  
+max       854.220000  14508.400000  
+
+---COMPETENCIA---
+<class 'pandas.DataFrame'>
+RangeIndex: 3552 entries, 0 to 3551
+Data columns (total 5 columns):
+ #   Column        Non-Null Count  Dtype  
+---  ------        --------------  -----  
+ 0   fecha         3552 non-null   str    
+ 1   producto_id   3552 non-null   str    
+ 2   Amazon        3552 non-null   float64
+ 3   Decathlon     3552 non-null   float64
+ 4   Deporvillage  3552 non-null   float64
+dtypes: float64(3), str(2)
+memory usage: 201.3 KB
+Nulos:
+fecha           0
+producto_id     0
+Amazon          0
+Decathlon       0
+Deporvillage    0
+dtype: int64
+Duplicados: 0
+Desc:
+             fecha producto_id       Amazon    Decathlon  Deporvillage
+count         3552        3552  3552.000000  3552.000000   3552.000000
+unique         148          24          NaN          NaN           NaN
+top     2021-10-25    PROD_001          NaN          NaN           NaN
+freq            24         148          NaN          NaN           NaN
+mean           NaN         NaN   118.623407   111.412182    118.894628
+std            NaN         NaN   156.095628   148.508132    160.216448
+min            NaN         NaN    16.850000    15.450000     16.770000
+25%            NaN         NaN    47.117500    43.285000     47.310000
+50%            NaN         NaN    73.180000    66.285000     72.700000
+75%            NaN         NaN   114.342500   111.172500    114.985000
+max            NaN         NaN   858.350000   867.337500    932.325000
